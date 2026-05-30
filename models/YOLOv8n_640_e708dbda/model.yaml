@@ -1,0 +1,27 @@
+model_id: cann900.model.YOLOv8n_640.e708dbda
+cann_version: 9.0.0
+name: YOLOv8n_640_e708dbda
+source_framework: ONNX
+input:
+  name: images
+  shape: [1, 3, 640, 640]
+  dtype: float32
+  format: NCHW
+output:
+  - name: boxes
+  - name: scores
+  - name: classes
+model_size: 3.2 MB
+flops: 8.7 GFLOPs
+weight_file: models/YOLOv8n_640_e708dbda/weights/yolov8n_sample.onnx
+repo_url: https://github.com/wybgit/ai-test-models
+repo_path: models/YOLOv8n_640_e708dbda/model.yaml
+open_source_url: https://github.com/ultralytics/ultralytics
+license: AGPL-3.0
+checksum_md5: 4423e708dbda1485eaf7ace8ba43c8b7
+description: YOLOv8n 640x640 ONNX sample for CANN 9.0.0 conversion, execution, and precision validation.
+tags:
+  - cv
+  - detection
+  - static-shape
+owner: model-team
